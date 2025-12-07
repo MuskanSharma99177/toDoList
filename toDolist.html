@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- todolist that can do:  -->
+
+<!-- ✔ Add tasks
+✔ Show tasks on screen
+✔ Save tasks in browser (localStorage)
+✔ Delete tasks
+✔ Tasks stay even after refreshing the page -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="toDolist.css">
+</head>
+<body>
+    <div class="container">
+        <h2>To-Do List</h2>
+        <div class="input-box">
+            <input id="taskInput" type="text" placeholder="Enter a task...">
+            <button onclick="addTask()">Add</button>
+        </div>
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="toDolist.js"></script>
+</body>
+</html>
